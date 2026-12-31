@@ -46,7 +46,8 @@ if __name__ == "__main__":
 
 这个仓库用于公开展示、交流和收集反馈；完整业务源码、生产配置与用户数据不公开。
 
-- 遇到问题，请在 [Issues](https://github.com/haohanxing411-dev/haohan-showcase/issues) 中说明复现步骤、预期结果和实际结果。
+- 如果涉及账号、数据泄露或其他安全问题，请[私下反馈](SECURITY.md)，避免在公开 Issue 中贴出敏感信息。
+- 一般使用问题，请在 [Issues](https://github.com/haohanxing411-dev/haohan-showcase/issues) 中说明复现步骤、预期结果和实际结果。
 - 请不要公开提交账号密码、验证码、密钥、聊天内容或其他个人信息。
 - 觉得这个方向有意思，欢迎点一下右上角的 **Star**。也欢迎提出你最希望浩瀚解决的真实问题。
 
